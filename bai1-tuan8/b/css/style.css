@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Helvetica, Arial, sans-serif;
+    background: linear-gradient(to bottom, #e7f3ff 0%, #ffffff 100%);
+    min-height: 100vh;
+}
+
+.fb-header {
+    background-color: #4267B2;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.fb-header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.fb-logo {
+    color: white;
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.fb-login {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.fb-login .login-submit {
+    margin-top: 18px;
+}
+
+.fb-login input {
+    padding: 4px 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 12px;
+    width: 140px;
+}
+
+.fb-login button {
+    background-color: #4267B2;
+    color: white;
+    border: 1px solid #29487d;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.fb-login button:hover {
+    background-color: #365899;
+}
+
+.fb-login-label {
+    color: white;
+    font-size: 12px;
+}
+
+.main-container {
+    max-width: 1000px;
+    margin: 50px auto;
+    display: flex;
+    gap: 50px;
+    padding: 0 20px;
+}
+
+.left-side {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.illustration {
+    width: 300px;
+    margin-bottom: 20px;
+}
+
+.welcome-text {
+    font-size: 32px;
+    color: #4267B2;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.3;
+}
+
+.tagline {
+    margin-top: 30px;
+    font-size: 16px;
+    color: #333;
+}
+
+.register-container {
+    flex: 1;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+}
+
+.register-container h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #606770;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.name-row {
+    display: flex;
+    gap: 10px;
+}
+
+.name-row input {
+    flex: 1;
+}
+
+.field-wrapper {
+    flex: 1;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd0d5;
+    border-radius: 5px;
+    font-size: 15px;
+    background-color: #f5f6f7;
+}
+
+input:focus {
+    outline: none;
+    border-color: #4267B2;
+    background-color: white;
+}
+
+input.error {
+    border-color: #dd3c10;
+}
+
+.error-message {
+    color: #dd3c10;
+    font-size: 13px;
+    margin-top: 5px;
+    display: none;
+}
+
+.error-message.show {
+    display: block;
+}
+
+.success-message {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #c3e6cb;
+    display: none;
+    text-align: center;
+    font-weight: bold;
+}
+
+.success-message.show {
+    display: block;
+}
+
+.btn-register {
+    width: 60%;
+    padding: 12px;
+    background-color: #00a400;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+}
+
+.btn-register:hover {
+    background-color: #42b72a;
+}
+
+.info-text {
+    font-size: 11px;
+    color: #777;
+    margin-top: 15px;
+    line-height: 1.5;
+}

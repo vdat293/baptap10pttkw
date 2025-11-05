@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng Ký Tài Khoản</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1>ĐĂNG KÝ TÀI KHOẢN</h1>
+
+        <form id="registerForm">
+            <!-- Phần đăng ký tài khoản -->
+            <div class="form-section">
+                <div class="form-group">
+                    <label for="username">Tên đăng nhập: <span class="required">*</span></label>
+                    <div class="input-wrapper">
+                        <input type="text" id="username" name="username" placeholder="txtDN">
+                        <span class="error-message" id="username-error"></span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Mật khẩu: <span class="required">*</span></label>
+                    <div class="input-wrapper">
+                        <input type="password" id="password" name="password" placeholder="txtMK">
+                        <span class="error-message" id="password-error"></span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirm-password">Nhập lại mật khẩu: <span class="required">*</span></label>
+                    <div class="input-wrapper">
+                        <input type="password" id="confirm-password" name="confirm-password" placeholder="txtXNMK">
+                        <span class="error-message" id="confirm-password-error"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phần thông tin cá nhân -->
+            <div class="form-section">
+                <h2>THÔNG TIN CÁ NHÂN</h2>
+
+                <div class="form-group">
+                    <label for="fullname">Họ và tên: <span class="required">*</span></label>
+                    <div class="input-wrapper">
+                        <input type="text" id="fullname" name="fullname" placeholder="txtName">
+                        <span class="error-message" id="fullname-error"></span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="birthdate">Ngày sinh: <span class="required">*</span></label>
+                    <div class="input-wrapper">
+                        <input type="date" id="birthdate" name="birthdate">
+                        <span class="error-message" id="birthdate-error"></span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Giới tính:</label>
+                    <div class="input-wrapper">
+                        <div class="radio-group">
+                            <label>
+                                <input type="radio" name="gender" value="Nam" checked> Nam
+                            </label>
+                            <label>
+                                <input type="radio" name="gender" value="Nữ"> Nữ
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Địa chỉ:</label>
+                    <div class="input-wrapper">
+                        <input type="text" id="address" name="address" placeholder="txtDC">
+                        <span class="error-message" id="address-error"></span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Điện thoại: <span class="required">*</span></label>
+                    <div class="input-wrapper">
+                        <input type="text" id="phone" name="phone" placeholder="txtDT">
+                        <span class="error-message" id="phone-error"></span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email: <span class="required">*</span></label>
+                    <div class="input-wrapper">
+                        <input type="email" id="email" name="email" placeholder="txtEmail">
+                        <span class="error-message" id="email-error"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button type="submit" class="btn btn-submit">Đăng ký</button>
+                <button type="button" class="btn btn-cancel" id="cancelBtn">Hủy</button>
+            </div>
+        </form>
+
+        <div class="success-message" id="successMessage"></div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 2. Thiết kế form xử lý dữ liệu</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Bài 2. Thiết kế form xử lý dữ liệu</h1>
+
+        <table id="flowerTable">
+            <thead>
+                <tr>
+                    <th>STT</th>
+                    <th>Hình ảnh</th>
+                    <th>Giá</th>
+                    <th>Số lượng</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>
+                        <img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=200&h=200&fit=crop"
+                            alt="Hoa 1" class="flower-img">
+                    </td>
+                    <td class="price-cell">20000</td>
+                    <td>
+                        <input type="number" class="quantity-input" value="20" min="0" data-price="20000">
+                    </td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>
+                        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=200&h=200&fit=crop"
+                            alt="Hoa 2" class="flower-img">
+                    </td>
+                    <td class="price-cell">40000</td>
+                    <td>
+                        <input type="number" class="quantity-input" value="5" min="0" data-price="40000">
+                    </td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>
+                        <img src="https://images.unsplash.com/photo-1591886960571-74d43a9d4166?w=200&h=200&fit=crop"
+                            alt="Hoa 3" class="flower-img">
+                    </td>
+                    <td class="price-cell">30000</td>
+                    <td>
+                        <input type="number" class="quantity-input" value="0" min="0" data-price="30000">
+                    </td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>
+                        <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=200&h=200&fit=crop"
+                            alt="Hoa 4" class="flower-img">
+                    </td>
+                    <td class="price-cell">50000</td>
+                    <td>
+                        <input type="number" class="quantity-input" value="0" min="0" data-price="50000">
+                    </td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>
+                        <img src="https://images.unsplash.com/photo-1455659817273-f96807779a8a?w=200&h=200&fit=crop"
+                            alt="Hoa 5" class="flower-img">
+                    </td>
+                    <td class="price-cell">30000</td>
+                    <td>
+                        <input type="number" class="quantity-input" value="0" min="0" data-price="30000">
+                    </td>
+                </tr>
+                <tr class="total-row">
+                    <td colspan="2">Tổng thành tiền</td>
+                    <td colspan="2" class="total-amount" id="totalAmount">600000</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="button-group">
+            <button class="btn btn-calculate" id="calculateBtn">Tính tổng tiền</button>
+            <button class="btn btn-reset" id="resetBtn">Làm mới</button>
+        </div>
+
+        <div class="message" id="message"></div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

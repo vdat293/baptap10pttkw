@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T-SPEED COMPANY</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>T-SPEED COMPANY</h1>
+        </div>
+
+        <div class="content">
+            <!-- Left Section: Market Table -->
+            <div class="left-section">
+                <div class="section-title">Bảng tin thị trường</div>
+
+                <div class="market-table">
+                    <h3>Vàng</h3>
+                    <div class="market-row">
+                        <div class="market-label">Mua vào</div>
+                        <div class="market-value" id="gold-buy"></div>
+                    </div>
+                    <div class="market-row">
+                        <div class="market-label">Bán ra</div>
+                        <div class="market-value" id="gold-sell"></div>
+                    </div>
+                </div>
+
+                <div class="market-table">
+                    <h3>USD</h3>
+                    <div class="market-row">
+                        <div class="market-label">Mua vào</div>
+                        <div class="market-value" id="usd-buy"></div>
+                    </div>
+                    <div class="market-row">
+                        <div class="market-label">Bán ra</div>
+                        <div class="market-value" id="usd-sell"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Middle Section: Form -->
+            <div class="middle-section">
+                <div class="section-title">Cập nhật giá cả thị trường</div>
+
+                <div class="form-group">
+                    <label>Mua vào</label>
+                    <input type="text" id="buy-price" placeholder="Nhập giá mua vào">
+                </div>
+
+                <div class="form-group">
+                    <label>Bán ra</label>
+                    <input type="text" id="sell-price" placeholder="Nhập giá bán ra">
+                </div>
+
+                <div class="form-group">
+                    <label>Loại xe</label>
+                    <select id="car-type">
+                        <option value="">-- Chọn loại xe --</option>
+                        <option value="../images/car1.jpg;35000">Toyota</option>
+                        <option value="../images/car2.jpg;15000">KIA</option>
+                        <option value="../images/car3.jpg;40000">Ford</option>
+                        <option value="../images/car4.jpg;32000">Civic</option>
+                        <option value="../images/car5.jpg;50000">Ferrari</option>
+                        <option value="../images/car7.jpg;45000">Mercedes</option>
+                    </select>
+                </div>
+
+                <div class="radio-group">
+                    <label><strong>Cập nhật cho:</strong></label><br>
+                    <label>
+                        <input type="radio" name="currency" value="1">
+                        Vàng
+                    </label>
+                    <label>
+                        <input type="radio" name="currency" value="0">
+                        USD
+                    </label>
+                </div>
+
+                <div class="button-group">
+                    <button class="btn btn-update" id="btn-update">Update</button>
+                    <button class="btn btn-state" id="btn-state" disabled>State</button>
+                </div>
+            </div>
+
+            <!-- Right Section: Price Display -->
+            <div class="right-section">
+                <div class="section-title">Bảng báo giá</div>
+
+                <div class="price-note">
+                    - với kiểu dáng thể thao, sang trọng<br>
+                    - nội bật, ít tốn nhiên liệu<br>
+                    - kiểu dáng thể thao
+                </div>
+
+                <img id="car-image" class="car-image" src="" alt="Car Image">
+
+                <div class="price-display">
+                    <div class="price-tag" id="car-price"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

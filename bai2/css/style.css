@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: white;
+    border: 2px solid #333;
+}
+
+.header {
+    background: linear-gradient(to right, #1a2942, #4a6fa5);
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200"><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="%23ffffff" font-size="48" font-weight="bold" opacity="0.3">🚗 🚗 🚗 🚗 🚗</text></svg>');
+    opacity: 0.3;
+}
+
+.header h1 {
+    color: white;
+    font-size: 42px;
+    letter-spacing: 8px;
+    position: relative;
+    z-index: 1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.content {
+    display: flex;
+    padding: 0;
+}
+
+.left-section {
+    flex: 1;
+    border-right: 2px solid #ccc;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+.middle-section {
+    flex: 1;
+    border-right: 2px solid #ccc;
+    padding: 20px;
+}
+
+.right-section {
+    flex: 1;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+.section-title {
+    color: #0066cc;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.market-table {
+    width: 100%;
+}
+
+.market-table h3 {
+    background-color: #e6f2ff;
+    padding: 8px;
+    margin: 10px 0 5px 0;
+    color: #0066cc;
+    font-size: 14px;
+}
+
+.market-row {
+    display: flex;
+    margin: 5px 0;
+}
+
+.market-label {
+    width: 80px;
+    padding: 8px;
+    background-color: #e6f2ff;
+    border: 1px solid #ccc;
+    text-align: center;
+    color: #0066cc;
+    font-weight: bold;
+}
+
+.market-value {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    background-color: white;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+    font-weight: bold;
+}
+
+.form-group input[type="text"],
+.form-group select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.radio-group {
+    margin: 15px 0;
+}
+
+.radio-group label {
+    display: inline-block;
+    margin-right: 20px;
+    font-weight: normal;
+}
+
+.radio-group input[type="radio"] {
+    margin-right: 5px;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.btn {
+    flex: 1;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.btn-update {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.btn-update:hover:not(:disabled) {
+    background-color: #45a049;
+}
+
+.btn-state {
+    background-color: #2196F3;
+    color: white;
+}
+
+.btn-state:hover:not(:disabled) {
+    background-color: #0b7dda;
+}
+
+.btn:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.price-display {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.price-note {
+    color: #0066cc;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: #f0f8ff;
+    border-left: 3px solid #0066cc;
+}
+
+.car-image {
+    width: 100%;
+    max-width: 250px;
+    height: 180px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    display: none;
+    margin: 15px auto;
+    object-fit: cover;
+    background-color: #f5f5f5;
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200"><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="%23cccccc" font-size="16">Hình ảnh xe</text></svg>');
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.car-image.is-visible {
+    display: block;
+}
+
+.price-tag {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    display: none;
+    margin-top: 10px;
+}
+
+.price-tag.is-visible {
+    display: inline-block;
+}

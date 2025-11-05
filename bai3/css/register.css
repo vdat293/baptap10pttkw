@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.form-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #e8f5e9;
+    padding: 20px;
+    border: 2px solid #4caf50;
+}
+
+h2 {
+    text-align: center;
+    color: #5c6bc0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid #4caf50;
+}
+
+td:first-child {
+    text-align: right;
+    width: 200px;
+    color: #5c6bc0;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+select {
+    width: 90%;
+    padding: 5px;
+}
+
+.select-small {
+    width: 70px;
+}
+
+.select-medium {
+    width: 100px;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+    display: block;
+    margin-top: 5px;
+}
+
+.btn {
+    padding: 8px 20px;
+    margin: 5px;
+    cursor: pointer;
+}

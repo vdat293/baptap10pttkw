@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook - Đăng ký</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+    <!-- Header giống Facebook -->
+    <div class="fb-header">
+        <div class="fb-header-content">
+            <div class="fb-logo">facebook</div>
+            <div class="fb-login">
+                <div>
+                    <label class="fb-login-label">Email hoặc điện thoại</label><br>
+                    <input type="text" placeholder="">
+                </div>
+                <div>
+                    <label class="fb-login-label">Mật khẩu</label><br>
+                    <input type="password" placeholder="">
+                </div>
+                <div class="login-submit">
+                    <button>Đăng nhập</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Container chính -->
+    <div class="main-container">
+        <!-- Phần bên trái -->
+        <div class="left-side">
+            <svg class="illustration" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+                <!-- Người 1 (màu xanh đậm) -->
+                <ellipse cx="100" cy="280" rx="60" ry="20" fill="#1877f2" opacity="0.3" />
+                <rect x="70" y="180" width="60" height="100" rx="30" fill="#2c5aa0" />
+                <circle cx="100" cy="140" r="35" fill="#4a6fa5" />
+                <rect x="60" y="200" width="20" height="60" rx="10" fill="#2c5aa0" />
+                <rect x="120" y="200" width="20" height="60" rx="10" fill="#2c5aa0" />
+
+                <!-- Người 2 (màu hồng) -->
+                <ellipse cx="200" cy="280" rx="60" ry="20" fill="#ff69b4" opacity="0.3" />
+                <rect x="170" y="180" width="60" height="100" rx="30" fill="#ffb6d9" />
+                <circle cx="200" cy="140" r="35" fill="#ffc8e3" />
+                <rect x="160" y="200" width="20" height="60" rx="10" fill="#ffb6d9" />
+                <rect x="220" y="200" width="20" height="60" rx="10" fill="#ffb6d9" />
+
+                <!-- Tóc và chi tiết -->
+                <path d="M 80 130 Q 75 115 85 110 Q 95 105 105 110 Q 115 115 120 130" fill="#2c3e50" />
+                <path d="M 180 130 Q 175 115 185 110 Q 195 105 205 110 Q 215 115 220 130" fill="#2c3e50" />
+            </svg>
+
+            <div class="welcome-text">Cảm ơn bạn<br>đã ghé thăm!</div>
+            <div class="tagline">Chúng tôi mong sớm gặp lại bạn.</div>
+        </div>
+
+        <!-- Form đăng ký -->
+        <div class="register-container">
+            <h2>Đăng ký</h2>
+            <p class="subtitle">Miễn phí và sẽ luôn như vậy.</p>
+
+            <div class="success-message" id="successMessage">
+                Người dùng đã đăng ký thành công!
+            </div>
+
+            <form id="registerForm">
+                <div class="form-group">
+                    <div class="name-row">
+                        <div class="field-wrapper">
+                            <input type="text" id="firstName" placeholder="Họ" autocomplete="off">
+                            <div class="error-message" id="firstName-error"></div>
+                        </div>
+                        <div class="field-wrapper">
+                            <input type="text" id="lastName" placeholder="Tên" autocomplete="off">
+                            <div class="error-message" id="lastName-error"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <input type="text" id="email" placeholder="Email đăng nhập" autocomplete="off">
+                    <div class="error-message" id="email-error"></div>
+                </div>
+
+                <div class="form-group">
+                    <input type="email" id="confirmEmail" placeholder="Nhập lại Email." autocomplete="off">
+                    <div class="error-message" id="confirmEmail-error"></div>
+                </div>
+
+                <div class="form-group">
+                    <input type="password" id="password" placeholder="Mật khẩu" autocomplete="off">
+                    <div class="error-message" id="password-error"></div>
+                </div>
+
+                <div class="form-group">
+                    <input type="number" id="birthYear" placeholder="Năm sinh" min="1900" max="2024" autocomplete="off">
+                    <div class="error-message" id="birthYear-error"></div>
+                </div>
+
+                <button type="submit" class="btn-register">Đăng ký</button>
+
+                <p class="info-text">
+                    Bằng cách nhấp vào Đăng ký, bạn đồng ý với Điều khoản, Chính sách dữ liệu và Chính sách cookie của
+                    chúng tôi.
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

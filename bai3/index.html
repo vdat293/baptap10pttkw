@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+    <link rel="stylesheet" href="css/register.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+    <div class="form-container">
+        <h2>Register Form</h2>
+        <form id="registerForm">
+            <table>
+                <tr>
+                    <td>Họ và tên (*):</td>
+                    <td>
+                        <input type="text" id="fullname" name="fullname">
+                        <span class="error" id="fullname-error"></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Tên Đăng nhập (*):</td>
+                    <td>
+                        <input type="text" id="username" name="username">
+                        <span class="error" id="username-error"></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Mật khẩu (*):</td>
+                    <td>
+                        <input type="password" id="password" name="password">
+                        <span class="error" id="password-error"></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Xác nhận mật khẩu (*):</td>
+                    <td>
+                        <input type="password" id="confirm-password" name="confirm-password">
+                        <span class="error" id="confirm-password-error"></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Ngày sinh:</td>
+                    <td>
+                        Ngày:
+                        <select id="day" name="day" class="select-small"></select>
+                        Tháng:
+                        <select id="month" name="month" class="select-small"></select>
+                        Năm:
+                        <select id="year" name="year" class="select-medium"></select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Điện thoại:</td>
+                    <td>
+                        <input type="text" id="phone" name="phone">
+                        <span class="error" id="phone-error"></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Địa chỉ:</td>
+                    <td>
+                        <input type="text" id="address" name="address">
+                    </td>
+                </tr>
+                <tr>
+                    <td>Email khác:</td>
+                    <td>
+                        <input type="text" id="email" name="email">
+                        <span class="error" id="email-error"></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Sở thích:</td>
+                    <td>
+                        <select id="hobby" name="hobby">
+                            <option value="Ca Nhạc">Ca Nhạc</option>
+                            <option value="Thể thao">Thể thao</option>
+                            <option value="Du lịch">Du lịch</option>
+                            <option value="Đọc sách">Đọc sách</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>
+                        <button type="submit" class="btn">Đăng Ký</button>
+                        <button type="button" class="btn" id="cancelBtn">Hủy</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+
+    <script src="js/register.js"></script>
+</body>
+
+</html>

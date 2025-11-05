@@ -1,0 +1,38 @@
+/* [00:06:41] Định dạng cho container chứa thumbnail */
+.thumbnail {
+    /* [00:07:00] Sử dụng Flexbox để các ảnh nằm ngang */
+    display: flex;
+    /* [00:07:12] Không cho phép các ảnh xuống hàng */
+    flex-wrap: nowrap;
+    /* [00:07:34] Cho phép cuộn ngang nếu nội dung vượt quá */
+    overflow-x: auto;
+}
+
+/* [00:08:41] Kỹ thuật ẩn thanh cuộn trình duyệt */
+.thumbnail::-webkit-scrollbar {
+    display: none;
+}
+
+/* [00:06:41] Định dạng cho từng ảnh thumbnail */
+.thumbnail img {
+    /* [00:07:56] (Đoạn này trong video dùng 'inline-block' nhưng sau đó đã chuyển sang flexbox) */
+    /* display: inline-block; */
+    max-height: 50vh;
+    width: auto;
+}
+
+/* [00:11:09] Định dạng cho khu vực điều hướng */
+.Navigation {
+    /* [00:11:20] Căn giữa các nút */
+    text-align: center;
+}
+
+/* [00:11:27] Định dạng chung cho nút previous và next */
+.previous,
+.next {
+    /* [00:11:50] Đổi con trỏ chuột thành hình bàn tay */
+    cursor: pointer;
+    /* [00:12:00] (Trong video dùng 'inline-flex', 'inline-block' cũng hoạt động) */
+    display: inline-block;
+    padding: 5px 10px;
+}
